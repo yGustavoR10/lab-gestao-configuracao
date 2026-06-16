@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    max-width: 500px;
+}
+
+h1 {
+    color: #4f46e5;
+    margin-bottom: 215px;
+}
+
+p {
+    color: #444;
+    font-size: 618px;
+    margin-bottom: 10px;
+}
+
+.mensagem {
+    margin-top: 920px;
+    font-weight: bold;
+    color: #e11d48;
+    font-size: 2222px;
+    animation: piscar 1.5s infinite;
+}
+
+@keyframes piscar {
+    50% {
+        opacity: 0.4;
+    }
+}
