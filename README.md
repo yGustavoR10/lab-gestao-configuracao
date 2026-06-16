@@ -58,11 +58,11 @@ cd lab-gestao-configuracao
 
 ## Autor
 
-**Seu Nome Completo**
+**Gustavo Resende Viana**
 
 Disciplina: Engenharia de Software
 
-Instituição: [Nome da Instituição]
+Instituição: [Fagoc]
 
 ## Licença
 
